@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Anaya 💚</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         INTRO SCREEN
+    ========================== -->
+
+    <section class="screen intro-screen" id="intro">
+
+        <div class="intro-glow"></div>
+
+        <div class="intro-content">
+
+            <p class="eyebrow">A little something for you</p>
+
+            <h1>
+                For
+                <span>Anaya</span>
+            </h1>
+
+            <p class="intro-line">
+                I made something for you...
+            </p>
+
+            <button class="main-open" id="openSurprise">
+                <span>OPEN</span>
+                <span class="button-dot"></span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CARD UNIVERSE
+    ========================== -->
+
+    <section class="screen card-screen" id="cardSection">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">A few little things</p>
+
+            <h2>
+                Because you deserve
+                <span>to hear them.</span>
+            </h2>
+
+            <p class="heading-note">
+                Tap a card and see what it says.
+            </p>
+
+        </div>
+
+
+        <div class="card-universe" id="cardUniverse">
+
+            <!-- CENTER -->
+
+            <div class="universe-center">
+
+                <div class="center-ring ring-one"></div>
+                <div class="center-ring ring-two"></div>
+
+                <div class="center-heart">
+                    ♥
+                </div>
+
+                <p>ANAYA</p>
+
+            </div>
+
+
+            <!-- CARD 1 -->
+
+            <button
+                class="memory-card card-one"
+                data-title="A little reminder"
+                data-message="You're probably appreciated more than you realise. Sometimes the smallest things you do are the things people remember most."
+            >
+                <span class="card-number">01</span>
+                <span class="card-icon">♡</span>
+                <strong>A little reminder</strong>
+                <small>tap me</small>
+            </button>
+
+
+            <!-- CARD 2 -->
+
+            <button
+                class="memory-card card-two"
+                data-title="Something I like"
+                data-message="Your kindness. Especially the kind that appears naturally, without you even thinking about it."
+            >
+                <span class="card-number">02</span>
+                <span class="card-icon">✦</span>
+                <strong>Something I like</strong>
+                <small>tap me</small>
+            </button>
+
+
+            <!-- CARD 3 -->
+
+            <button
+                class="memory-card card-three"
+                data-title="For the days you forget"
+                data-message="You don't have to have everything figured out. You're allowed to grow slowly, change your mind, and simply be yourself."
+            >
+                <span class="card-number">03</span>
+                <span class="card-icon">○</span>
+                <strong>For the days you forget</strong>
+                <small>tap me</small>
+            </button>
+
+
+            <!-- CARD 4 -->
+
+            <button
+                class="memory-card card-four"
+                data-title="A tiny wish"
+                data-message="I hope this year gives you more peaceful mornings, unexpected laughs, beautiful memories and people who genuinely make you happy."
+            >
+                <span class="card-number">04</span>
+                <span class="card-icon">✿</span>
+                <strong>A tiny wish</strong>
+                <small>tap me</small>
+            </button>
+
+
+            <!-- CARD 5 -->
+
+            <button
+                class="memory-card card-five"
+                data-title="Just because"
+                data-message="You don't need a special reason to deserve good things. You deserve them simply because you're you."
+            >
+                <span class="card-number">05</span>
+                <span class="card-icon">+</span>
+                <strong>Just because</strong>
+                <small>tap me</small>
+            </button>
+
+
+            <!-- CARD 6 -->
+
+            <button
+                class="memory-card card-six"
+                data-title="One more thing"
+                data-message="Never lose the person you are when you're completely yourself. That's one of the best things about you."
+            >
+                <span class="card-number">06</span>
+                <span class="card-icon">∞</span>
+                <strong>One more thing</strong>
+                <small>tap me</small>
+            </button>
+
+        </div>
+
+
+        <button class="continue-button" id="continueOne">
+            there's more ↓
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         MODAL FOR CARDS
+    ========================== -->
+
+    <div class="message-modal" id="messageModal">
+
+        <div class="modal-backdrop"></div>
+
+        <div class="modal-card">
+
+            <button class="close-modal" id="closeModal">
+                ×
+            </button>
+
+            <div class="modal-icon" id="modalIcon">
+                ♡
+            </div>
+
+            <p class="modal-label">A little note for you</p>
+
+            <h3 id="modalTitle">
+                A little reminder
+            </h3>
+
+            <p id="modalMessage">
+                Your message will appear here.
+            </p>
+
+            <div class="modal-line"></div>
+
+            <span class="modal-sign">
+                — for Anaya 💚
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         CHOOSE A WISH
+    ========================== -->
+
+    <section class="screen wish-screen" id="wishSection">
+
+        <div class="wish-content">
+
+            <p class="eyebrow">
+                Okay, one little game
+            </p>
+
+            <h2>
+                Pick one.
+                <span>Don't overthink it.</span>
+            </h2>
+
+            <p class="wish-subtitle">
+                One of these has a little message waiting for you.
+            </p>
+
+
+            <div class="wish-options">
+
+                <button class="wish-card" data-wish="0">
+                    <span>01</span>
+                    <strong>🌙</strong>
+                    <small>mystery</small>
+                </button>
+
+                <button class="wish-card" data-wish="1">
+                    <span>02</span>
+                    <strong>♡</strong>
+                    <small>something sweet</small>
+                </button>
+
+                <button class="wish-card" data-wish="2">
+                    <span>03</span>
+                    <strong>✦</strong>
+                    <small>a little surprise</small>
+                </button>
+
+            </div>
+
+
+            <div class="wish-result" id="wishResult">
+
+                <div class="result-circle">♡</div>
+
+                <p id="wishText"></p>
+
+            </div>
+
+
+            <button class="continue-button hidden" id="continueTwo">
+                keep going ↓
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         BIRTHDAY REVEAL
+    ========================== -->
+
+    <section class="screen reveal-screen" id="revealSection">
+
+        <div class="reveal-content">
+
+            <div class="reveal-orb" id="revealOrb">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+            <p class="reveal-small">
+                and now...
+            </p>
+
+            <h2 id="birthdayTitle">
+                Happy Birthday
+            </h2>
+
+            <h3>
+                Anaya
+            </h3>
+
+            <p class="reveal-caption">
+                This little corner of the internet is officially yours today.
+            </p>
+
+            <button class="final-button" id="showLetter">
+                one last thing
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FINAL LETTER
+    ========================== -->
+
+    <section class="screen letter-screen" id="letterSection">
+
+        <div class="letter-container">
+
+            <div class="letter-top">
+
+                <span>FOR ANAYA</span>
+
+                <span>♡</span>
+
+            </div>
+
+
+            <p class="letter-intro">
+                Before you go...
+            </p>
+
+
+            <h2>
+                One last thing
+            </h2>
+
+
+            <div class="letter-body">
+
+                <p>
+                    I hope this little surprise reminds you of something
+                    simple: you are genuinely special to the people who
+                    have the chance to know you.
+                </p>
+
+                <p>
+                    I hope this year brings you the kind of happiness that
+                    doesn't need a reason, the kind of memories you look
+                    back on and smile at, and people who make you feel
+                    completely comfortable being yourself.
+                </p>
+
+                <p>
+                    Keep your kindness, your little habits, your sense of
+                    humour, and all the things that make you, you. You don't
+                    need to become someone else to be wonderful.
+                </p>
+
+                <p class="final-wish">
+                    Happy birthday, Anaya. 💚
+                    <br>
+                    I hope this year is really, really good to you.
+                </p>
+
+            </div>
+
+
+            <div class="letter-footer">
+
+                <span>made with a little love</span>
+
+                <span>✦</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
